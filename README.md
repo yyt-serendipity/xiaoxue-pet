@@ -8,6 +8,14 @@
 
 ![人物与陪伴动作](docs/images/actions.png)
 
+## 男生版也来了
+
+同一项目提供 **男生同学桌宠 v1.0.5**：蓬松短发、眼镜、蓝灰外套、奶油白内搭与浅色鞋，睡觉采用坐着抱枕头的姿势。两版各自安装、各自保存设置。
+
+[男生版安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Setup.exe) · [男生版全部下载](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.5) · [人物预览与使用说明](docs/BOY_EDITION.md)
+
+![男生版陪伴动作](docs/images/boy-actions.png)
+
 ## 她能陪你做什么
 
 | 日常陪伴 | 使用方式 |
