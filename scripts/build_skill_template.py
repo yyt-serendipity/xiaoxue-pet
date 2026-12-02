@@ -8,7 +8,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ('main.py', '桌宠.py', 'animation.py', 'app_paths.py', 'companion.py',
          'companion_lines.py', 'desktop_geometry.py', 'game_guard.py', 'pet_theme.py', 'body_motion.py', 'test_body_motion.py',
-         'sprite_store.py', 'prepare_assets.py', 'prepare_unified_art.py', 'build_heart_motion.py', 'build_action_motion.py',
+         'sprite_store.py', 'prepare_assets.py', 'compile_paired_art.py', 'prepare_unified_art.py', 'build_heart_motion.py', 'build_action_motion.py',
          'test_animation.py', 'test_app_paths.py', 'test_companion.py', 'test_desktop_geometry.py',
          'test_guard.py', 'test_playroom.py', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'VERSION',
          'requirements.txt', 'requirements-build.txt', 'requirements-lock.txt',

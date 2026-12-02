@@ -25,8 +25,8 @@ python -m venv .venv
 
 | 文件 | 作用 |
 |---|---|
-| XiaoxuePet-1.0.5-Setup.exe | 当前用户安装版 |
-| XiaoxuePet-1.0.5-Windows-x64.zip | 完整免安装目录 |
+| XiaoxuePet-1.0.6-Setup.exe | 当前用户安装版 |
+| XiaoxuePet-1.0.6-Windows-x64.zip | 完整免安装目录 |
 | app/XiaoxuePet/ | 未压缩程序目录 |
 | verification.json | 安装/升级/卸载与冻结启动测试结果 |
 | SHA256SUMS.txt | 安装包、免安装包校验值 |
@@ -72,14 +72,14 @@ python -m venv .venv
 1. 在自己的 GitHub 账号创建独立仓库，建议仓库名 `xiaoxue-pet`。
 2. 将导出的 `xiaoxue-pet/` 作为仓库根目录，初始化 Git 并提交；不用原开发目录的远程地址。
 3. 保留 `LICENSE` 与 `THIRD_PARTY_NOTICES.md`，不把独立品牌表述为基础代码全部原创。
-4. 创建版本标签和 Release，例如 `v1.0.5`。
+4. 创建版本标签和 Release，例如 `v1.0.6`。
 5. 将 Setup.exe、Windows-x64.zip、skill.zip、SHA256SUMS.txt 作为 Release 附件；不要把 EXE 提交进 Git 历史。
 6. 使用另一台机器下载、校验并试运行，再扩大发布范围。
 
 ## 5. 校验与常见打包问题
 
 ```powershell
-Get-FileHash .\XiaoxuePet-1.0.5-Setup.exe -Algorithm SHA256
+Get-FileHash .\XiaoxuePet-1.0.6-Setup.exe -Algorithm SHA256
 ```
 
 将结果与 SHA256SUMS.txt 对照。当前产物未签名，不建议通过关闭杀毒软件解决提示。

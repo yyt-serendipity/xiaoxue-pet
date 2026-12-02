@@ -8,20 +8,20 @@
   "results": [
     {
       "rate": 1.0,
-      "draw_p95_ms": 1.569,
-      "draw_median_ms": 0.365,
+      "draw_p95_ms": 1.476,
+      "draw_median_ms": 0.326,
       "working_set_range_mib": [
-        53.95,
-        56.98
+        54.04,
+        57.22
       ]
     },
     {
       "rate": 0.75,
-      "draw_p95_ms": 1.249,
-      "draw_median_ms": 0.365,
+      "draw_p95_ms": 1.136,
+      "draw_median_ms": 0.338,
       "working_set_range_mib": [
-        54.85,
-        57.07
+        55.25,
+        57.36
       ]
     }
   ]

@@ -9,6 +9,10 @@ from animation import load_frames_raw, alpha_bounds
 
 def prepare(directory):
     directory = Path(directory)
+    if (directory / 'paired-style.json').exists():
+        from compile_paired_art import compile_assets
+        compile_assets(directory)
+        return
     output = directory / 'prepared'
     output.mkdir(exist_ok=True)
     heights = [119, 187, 238, 306]

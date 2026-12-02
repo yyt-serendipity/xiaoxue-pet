@@ -1,18 +1,20 @@
 # 小薛同学桌宠
 
+**1.0.6 · 男女版统一画风**：全套动作采用同一双人形象基准，统一头身比例与质感，同档尺寸下男生略高。[查看新形象与处理说明](docs/PAIRED_STYLE.md)。
+
 一个轻量、安静的 Windows 动漫桌面伙伴。工作时陪你看书，休息时挥手、比心，适时提醒喝水和走动；进入全屏、游戏或会议等场景时自动避让。
 
-**v1.0.5 · Windows 10/11 x64 · 默认离线陪伴 · 无需安装 Python**
+**v1.0.6 · Windows 10/11 x64 · 默认离线陪伴 · 无需安装 Python**
 
-[下载安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/v1.0.5/XiaoxuePet-1.0.5-Setup.exe) · [免安装版](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/v1.0.5/XiaoxuePet-1.0.5-Windows-x64.zip) · [全部下载与校验](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/v1.0.5) · [使用指南](docs/USER_GUIDE.md)
+[下载安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/v1.0.6/XiaoxuePet-1.0.6-Setup.exe) · [免安装版](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/v1.0.6/XiaoxuePet-1.0.6-Windows-x64.zip) · [全部下载与校验](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/v1.0.6) · [使用指南](docs/USER_GUIDE.md)
 
 ![人物与陪伴动作](docs/images/actions.png)
 
 ## 男生版也来了
 
-同一项目提供 **男生同学桌宠 v1.0.5**：蓬松短发、眼镜、蓝灰外套、奶油白内搭与浅色鞋，睡觉采用坐着抱枕头的姿势。两版各自安装、各自保存设置。
+同一项目提供 **男生同学桌宠 v1.0.6**：蓬松短发、眼镜、蓝灰外套、奶油白内搭与浅色鞋，睡觉采用坐着抱枕头的姿势。两版各自安装、各自保存设置。
 
-[男生版安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Setup.exe) · [男生版全部下载](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.5) · [人物预览与使用说明](docs/BOY_EDITION.md)
+[男生版安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.6/BoyCompanionPet-1.0.6-Setup.exe) · [男生版全部下载](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.6) · [人物预览与使用说明](docs/BOY_EDITION.md)
 
 ![男生版陪伴动作](docs/images/boy-actions.png)
 
@@ -55,7 +57,7 @@
 
 ## 安装与启动
 
-1. 从 [Release](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/v1.0.5) 下载 `XiaoxuePet-1.0.5-Setup.exe`。
+1. 从 [Release](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/v1.0.6) 下载 `XiaoxuePet-1.0.6-Setup.exe`。
 2. 选择安装位置，例如 `D:\Apps\XiaoxuePet`，可创建桌面快捷方式。
 3. 启动「小薛同学桌宠」。右键人物或托盘图标可打开完整菜单、隐藏或退出。
 
@@ -80,7 +82,7 @@
 
 附带独立的 **xiaoxue-pet Codex skill**，包含代码模板、素材检查、预览和 Windows 打包流程。
 
-1. 下载 [xiaoxue-pet-skill.zip](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/v1.0.5/xiaoxue-pet-skill.zip)。
+1. 下载 [xiaoxue-pet-skill.zip](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/v1.0.6/xiaoxue-pet-skill.zip)。
 2. 将 `xiaoxue-pet` 文件夹放到 `~/.codex/skills/`，新开一个 Codex 会话。
 3. 上传人物照片，说明目标人物，例如：
 
@@ -111,7 +113,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe scripts/verify_release.py
 ```
 
-v1.0.5 通过 41 项测试及安装、升级、卸载与冻结程序启动验证。验证范围见 [发布核验记录](docs/release-validation.json)，构建说明见 [打包与发布](docs/RELEASE.md)。
+v1.0.6 通过 41 项测试及安装、升级、卸载与冻结程序启动验证。验证范围见 [发布核验记录](docs/release-validation.json)，构建说明见 [打包与发布](docs/RELEASE.md)。
 
 ## 隐私、来源与许可
 

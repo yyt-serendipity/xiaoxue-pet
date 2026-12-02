@@ -6,14 +6,14 @@
 
 ## 下载与安装
 
-Windows 10/11 x64，无需安装 Python。当前版本 **1.0.5**，发布标签为 `boy-v1.0.5`。
+Windows 10/11 x64，无需安装 Python。当前版本 **1.0.6**，发布标签为 `boy-v1.0.6`。
 
 | 下载 | 使用方式 |
 |---|---|
-| [EXE 安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Setup.exe) | 支持自定义目录，例如 `D:\Apps\BoyCompanionPet` |
-| [免安装 ZIP](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Windows-x64.zip) | 完整解压，运行 `BoyCompanionPet.exe`，保留 `_internal` |
-| [男生版完整源码](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Source.zip) | 包含男生版代码、人物素材、动画预览、测试及构建脚本 |
-| [全部附件与校验值](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.5) | `SHA256SUMS.txt`、安装验证报告与使用说明 |
+| [EXE 安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.6/BoyCompanionPet-1.0.6-Setup.exe) | 支持自定义目录，例如 `D:\Apps\BoyCompanionPet` |
+| [免安装 ZIP](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.6/BoyCompanionPet-1.0.6-Windows-x64.zip) | 完整解压，运行 `BoyCompanionPet.exe`，保留 `_internal` |
+| [男生版完整源码](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.6/BoyCompanionPet-1.0.6-Source.zip) | 包含男生版代码、人物素材、动画预览、测试及构建脚本 |
+| [全部附件与校验值](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.6) | `SHA256SUMS.txt`、安装验证报告与使用说明 |
 
 仓库根目录代码仍对应小薛同学女生版。开发男生版请下载上面的 **BoyCompanionPet 源码附件**；GitHub 自动生成的 Source code 压缩包对应仓库本身。
 

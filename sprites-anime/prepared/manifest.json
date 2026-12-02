@@ -1,15 +1,28 @@
 {
-  "version": 1,
+  "version": 2,
   "heights": [
     119,
     187,
     238,
     306
   ],
+  "paired_style": {
+    "version": 1,
+    "role": "girl",
+    "standing_height": 0.84,
+    "style": "paired-2026-12",
+    "full_figure_only": true
+  },
   "sources": {
-    "turnaround.png": "dc88b963c0c845df80d34431637d88586f991a36e0affaf396da60bde37808dc",
-    "walk-cycle.png": "c1f0792829316ccff7b08abcce1b7064d3a5506c2d886c6855cef56e08d9b022",
-    "wave-cycle.png": "bbb1115ea294fe133f047dc8df78983762a7ed7a93c639e51bdedc0411d2b934",
-    "blink-cycle.png": "932a8a26773d52e1fa95537f208d08d73ec9e5e326ba8608d83b4e93c7f5b5db"
+    "turnaround.png": "43fe17a434a1db079032291aa01d7350d91d0b7339e82cb8097bc97a519221fd",
+    "blink-cycle.png": "525b06e9da378ef87fc38ba8908a36d3b39e69151f6a4be977fcee5e40071ac2",
+    "wave-cycle.png": "1ee89dd5b1a644d31663a284c67a5abdf0610d448e88037f7e07ffc732cd5309",
+    "walk-cycle.png": "1d86baac6d0bf575db5d18e5d71b64881bbb97d465cd528c1c13dc0f14b18691",
+    "unified-source\\drink.png": "b0c69390d10c9de210d07ca19b0ecb86daf4cd0aace4a6f3060ea950b4507325",
+    "unified-source\\care.png": "fc2aed9dbff3836d9704367b4448c9a490d69c5438fbac370d97997a9fc6c338",
+    "unified-source\\expressions.png": "684132b807faa6c11474211ec89385c55baab4d9a4d767592eafc10def773082",
+    "unified-source\\heart-finger.png": "3ab1c7d090bbfd0888ae04ac6e29c43ee3c120814dd18bc4f6999d89a3156dca",
+    "unified-source\\heart-chest.png": "c087956724b78ae435a56a948f02ae82157b871107d2f364b3a90222fd75f68a",
+    "unified-source\\heart-overhead.png": "fde6189b3343061a6c2cceb8239dc0c0b9edb23ac806fe4771bedebd160ffa96"
   }
 }

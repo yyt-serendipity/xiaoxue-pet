@@ -2,7 +2,7 @@
 
 ## 安装与首次启动
 
-运行 `XiaoxuePet-1.0.5-Setup.exe`。默认安装到当前用户的 `%LOCALAPPDATA%\Programs\XiaoxuePet`。可直接编辑安装路径，或点击「更改」选择其他本地磁盘；选择父文件夹后自动建立 XiaoxuePet 专用子目录，请确认输入框中的最终位置。当前账户需要对所选目录有写入权限。
+运行 `XiaoxuePet-1.0.6-Setup.exe`。默认安装到当前用户的 `%LOCALAPPDATA%\Programs\XiaoxuePet`。可直接编辑安装路径，或点击「更改」选择其他本地磁盘；选择父文件夹后自动建立 XiaoxuePet 专用子目录，请确认输入框中的最终位置。当前账户需要对所选目录有写入权限。
 
 已安装时自动使用原目录升级。若要迁移位置，先卸载旧程序再选新位置安装；个人设置继续保存在原用户数据目录。
 也可以完整解压免安装 ZIP，双击 `XiaoxuePet.exe`；不要删除旁边的 `_internal`。

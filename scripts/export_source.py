@@ -10,7 +10,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 TOP = ('main.py', '桌宠.py', 'animation.py', 'app_paths.py', 'companion.py', 'companion_lines.py',
        'desktop_geometry.py', 'game_guard.py', 'pet_theme.py', 'sprite_store.py',
-       'prepare_assets.py', 'body_motion.py', 'test_body_motion.py',
+       'prepare_assets.py', 'compile_paired_art.py', 'body_motion.py', 'test_body_motion.py',
        'prepare_unified_art.py', 'build_heart_motion.py', 'build_action_motion.py', 'probe_unified_art.py',
        'test_animation.py', 'test_app_paths.py', 'test_companion.py', 'test_desktop_geometry.py',
        'test_guard.py', 'test_playroom.py', 'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md',
@@ -23,6 +23,8 @@ RAW = ('turnaround.png', 'walk-cycle.png', 'wave-cycle.png', 'blink-cycle.png')
 def candidates():
     files = [ROOT/name for name in TOP]
     files += [ROOT/'sprites-anime'/name for name in RAW]
+    if (ROOT/'sprites-anime/paired-style.json').exists():
+        files.append(ROOT/'sprites-anime/paired-style.json')
     for folder in ('docs', 'scripts', 'skills/xiaoxue-pet', 'packaging', '.github'):
         files += [p for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts]
     for p in (ROOT/'sprites-anime/prepared').rglob('*'):
