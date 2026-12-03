@@ -15,8 +15,8 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("小薛同学桌宠安装程序")]
 [assembly: AssemblyProduct("小薛同学桌宠")]
-[assembly: AssemblyVersion("1.0.6.0")]
-[assembly: AssemblyFileVersion("1.0.6.0")]
+[assembly: AssemblyVersion("1.0.5.0")]
+[assembly: AssemblyFileVersion("1.0.5.0")]
 
 static class Product {
     public const string Name = "小薛同学桌宠";
@@ -99,7 +99,7 @@ static class Product {
         Shortcut(start, root, false);
         if (desktop) Shortcut(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), Name + ".lnk"), root, false);
         using (RegistryKey key = Registry.CurrentUser.CreateSubKey(RegistryPath)) {
-            key.SetValue("DisplayName", Name); key.SetValue("DisplayVersion", "1.0.6");
+            key.SetValue("DisplayName", Name); key.SetValue("DisplayVersion", "1.0.5");
             key.SetValue("InstallLocation", root); key.SetValue("DisplayIcon", Path.Combine(root, Exe));
             key.SetValue("UninstallString", "\"" + Path.Combine(root, "Uninstall.exe") + "\"");
             key.SetValue("NoModify", 1, RegistryValueKind.DWord); key.SetValue("NoRepair", 1, RegistryValueKind.DWord);
@@ -260,7 +260,7 @@ class SetupWindow : Form {
         art.Controls.Add(Caption("也给专注留一点空间",31,411,195,24,9,false,muted));
         Controls.Add(art);
         Controls.Add(Caption("让陪伴，住进桌面",274,39,450,44,22,true,ink));
-        Controls.Add(Caption(Product.Name + "  /  1.0.6",276,94,448,26,10,false,muted));
+        Controls.Add(Caption(Product.Name + "  /  1.0.5",276,94,448,26,10,false,muted));
         Controls.Add(Caption("安装位置",274,157,400,24,10,true,ink));
         var path = new PathBox { Location = new Point(274,192), Size = new Size(346,44) };
         location.BorderStyle = BorderStyle.None; location.Location = new Point(12,12); location.Size = new Size(322,24);

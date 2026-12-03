@@ -5,6 +5,7 @@ on:
       release_id:
         description: Existing draft release ID
         required: true
+        default: "424096623"
         type: string
 permissions:
   contents: write
