@@ -10,11 +10,19 @@
 
 ## 男生版也来了
 
-同一项目提供 **男生同学桌宠 v1.0.5**：蓬松短发、眼镜、蓝灰外套、奶油白内搭与浅色鞋，睡觉采用坐着抱枕头的姿势。两版各自安装、各自保存设置。
+同一项目提供 **男生同学桌宠 v1.0.7**：采用确认后的柔和 Q 版，蓬松短发、眼镜、蓝灰外套、奶油白内搭与浅色鞋，睡觉采用坐着抱枕头的姿势。两版各自安装、各自保存设置。
 
-[男生版安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Setup.exe) · [男生版全部下载](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.5) · [人物预览与使用说明](docs/BOY_EDITION.md)
+[男生版安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.7/BoyCompanionPet-1.0.7-Setup.exe) · [男生版全部下载](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.7) · [人物预览与使用说明](docs/BOY_EDITION.md)
 
 ![男生版陪伴动作](docs/images/boy-actions.png)
+
+## 安卓轻量预览版
+
+**0.1.2-preview** 同时包含原版 Q 版女生与新版男生，原生 Android 实现，APK 约 27.6 MiB。支持悬浮陪伴、拖动、挥手、比心、看书和睡觉。锁屏、熄屏或横屏时隐藏并释放图片缓存，通知栏可暂停或停止。
+
+[下载 APK](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/android-v0.1.2/XiaoxuePet-Android-0.1.2-preview.apk) · [完整源码与校验](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/android-v0.1.2) · [小米使用说明](docs/ANDROID.md)
+
+Android 8.0 及以上。尚未完成小米真机验证，2 MiB 仅为图片缓存上限，不是应用总内存；实际流畅度、耗电及游戏影响仍需实测。
 
 ## 她能陪你做什么
 

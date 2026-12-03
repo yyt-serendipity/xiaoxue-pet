@@ -1,0 +1,22 @@
+{
+  "version": "0.1.2-preview",
+  "apk_bytes": 28982918,
+  "sha256": "f718e75c4626bfb9506896f30b915a3eca025f943b9da42a0401593fd7ef5ad2",
+  "native_library_count": 0,
+  "image_cache_budget_bytes": 2097152,
+  "device_test": "pending: no connected Xiaomi device verified",
+  "checks": [
+    "Java compilation",
+    "Pure timeline boundary/continuity assertions",
+    "D8 compilation",
+    "APK signature",
+    "ZIP alignment",
+    "Package contents",
+    "568 PNG dimensions and SHA-256 digests",
+    "Atlas keyframes and edge ranges",
+    "APK local/central ZIP headers",
+    "Manifest permissions inspected"
+  ],
+  "performance": "Frame-rate limits and cache caps are implementation targets, not measured device performance.",
+  "connected_devices": 0
+}

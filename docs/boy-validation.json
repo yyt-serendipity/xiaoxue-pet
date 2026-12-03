@@ -1,0 +1,56 @@
+{
+  "version": "1.0.7",
+  "role": "boy",
+  "art_style": "approved-q-boy-refinement",
+  "prepared_image_validation": "passed: 970 PNGs",
+  "unit_tests": "41 passed",
+  "runtime_sizes": [
+    119,
+    187,
+    238
+  ],
+  "source_frame_limit": 2,
+  "blend_cache_mib": 2,
+  "render_probe": {
+    "scope": "current Qt widget, offscreen, same code, fixed 20ms sampling, no encoder buffers; not runtime scheduler or game FPS",
+    "height": 187,
+    "duration_s": 5.2,
+    "frames": 260,
+    "source_frame_limit": 2,
+    "blend_cache_mib": 2,
+    "results": [
+      {
+        "rate": 1.0,
+        "draw_p95_ms": 1.413,
+        "draw_median_ms": 0.404,
+        "working_set_range_mib": [
+          54.3,
+          57.48
+        ]
+      },
+      {
+        "rate": 0.75,
+        "draw_p95_ms": 1.22,
+        "draw_median_ms": 0.366,
+        "working_set_range_mib": [
+          54.79,
+          57.33
+        ]
+      }
+    ]
+  },
+  "installer_validation": {
+    "frozen_app_smoke_test": "passed",
+    "installer_extract": "passed",
+    "custom_path_unicode_and_spaces": "passed",
+    "relative_and_drive_root_rejected": "passed",
+    "upgrade_location_conflict_rejected": "passed",
+    "nonempty_foreign_folder_preserved": "passed",
+    "installer_upgrade": "passed",
+    "uninstall_preserves_unknown_files_and_settings": "passed",
+    "registry_and_shortcuts": "not mutated by automated test",
+    "network_calls": "not exercised",
+    "platform": "local Windows x64"
+  },
+  "visual_review": "whole-figure actions reviewed at runtime size; optical-flow blur can remain"
+}

@@ -1,19 +1,19 @@
 # 男生同学桌宠
 
-小薛同学桌宠项目中的另一位桌面伙伴。保留蓬松短发、银色黑上框眼镜、蓝灰外套，搭配奶油白针织内搭、米白浅灰低帮鞋。睡觉采用坐着抱浅灰枕头打盹的姿势。
+小薛同学桌宠项目中的另一位桌面伙伴。1.0.7 以确认后的男生形象重新制作全部动作，让脸型与配色更柔和，保留自然短发和正常四肢比例；女生继续使用原版 Q 版 1.0.5。保留蓬松短发、银色黑上框眼镜、蓝灰外套，搭配奶油白内搭、米白浅灰低帮鞋。睡觉采用坐着抱浅灰枕头打盹的姿势。
 
 ![男生版动作总览](images/boy-actions.png)
 
 ## 下载与安装
 
-Windows 10/11 x64，无需安装 Python。当前版本 **1.0.5**，发布标签为 `boy-v1.0.5`。
+Windows 10/11 x64，无需安装 Python。当前版本 **1.0.7**，发布标签为 `boy-v1.0.7`。
 
 | 下载 | 使用方式 |
 |---|---|
-| [EXE 安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Setup.exe) | 支持自定义目录，例如 `D:\Apps\BoyCompanionPet` |
-| [免安装 ZIP](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Windows-x64.zip) | 完整解压，运行 `BoyCompanionPet.exe`，保留 `_internal` |
-| [男生版完整源码](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.5/BoyCompanionPet-1.0.5-Source.zip) | 包含男生版代码、人物素材、动画预览、测试及构建脚本 |
-| [全部附件与校验值](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.5) | `SHA256SUMS.txt`、安装验证报告与使用说明 |
+| [EXE 安装包](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.7/BoyCompanionPet-1.0.7-Setup.exe) | 支持自定义目录，例如 `D:\Apps\BoyCompanionPet` |
+| [免安装 ZIP](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.7/BoyCompanionPet-1.0.7-Windows-x64.zip) | 完整解压，运行 `BoyCompanionPet.exe`，保留 `_internal` |
+| [男生版完整源码](https://github.com/yyt-serendipity/xiaoxue-pet/releases/download/boy-v1.0.7/BoyCompanionPet-1.0.7-Source.zip) | 包含男生版代码、人物素材、动画预览、测试及构建脚本 |
+| [全部附件与校验值](https://github.com/yyt-serendipity/xiaoxue-pet/releases/tag/boy-v1.0.7) | `SHA256SUMS.txt`、安装验证报告与使用说明 |
 
 仓库根目录代码仍对应小薛同学女生版。开发男生版请下载上面的 **BoyCompanionPet 源码附件**；GitHub 自动生成的 Source code 压缩包对应仓库本身。
 
@@ -30,6 +30,10 @@ Windows 10/11 x64，无需安装 Python。当前版本 **1.0.5**，发布标签�
 ![男生版陪伴页](images/boy-companion-panel.png)
 
 采用完整人物帧与轻微整体运动；部分中间帧仍可能有重影，看书、睡觉等姿势不代表都有连续原画。源码中附动画与速度对比页，解压后在本机打开 HTML 即可查看。
+
+<p><img src="images/boy-wave.png" width="240" alt="新版男生舒缓挥手"><img src="images/boy-heart.png" width="240" alt="新版男生胸前比心"></p>
+
+以上为当前 Qt 控件的离屏动画采样。
 
 ## 与女生版共存
 
